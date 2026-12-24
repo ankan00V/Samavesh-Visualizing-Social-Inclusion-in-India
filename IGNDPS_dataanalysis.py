@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
